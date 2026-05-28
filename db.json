@@ -1,0 +1,140 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Đèn Thả Cầu Washi",
+      "description": "Đèn trang trí phong cách hiện đại cho không gian sống sang trọng, mang lại ánh sáng ấm áp và tinh tế.",
+      "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=500",
+      "price": 1200000,
+      "category": "Ánh sáng & phụ kiện",
+      "company": "ATELIER"
+    },
+    {
+      "id": "2",
+      "name": "Bàn Ăn Gỗ Sồi",
+      "description": "Bàn ăn gỗ cao cấp với thiết kế hiện đại và tinh tế, làm từ gỗ sồi tự nhiên nhập khẩu.",
+      "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?w=500",
+      "price": 12000000,
+      "category": "Nội thất phòng ăn",
+      "company": "ATELIER"
+    },
+    {
+      "id": "3",
+      "name": "Ghế Sofa Kem Hiện Đại",
+      "description": "Ghế sofa tối giản được làm từ chất liệu cao cấp, mang lại cảm giác êm ái tuyệt vời.",
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=500",
+      "price": 15500000,
+      "category": "Phòng khách",
+      "company": "ATELIER"
+    },
+    {
+      "id": "4",
+      "name": "Kệ Gỗ Bắc Âu",
+      "description": "Kệ gỗ phong cách Bắc Âu dành cho phòng khách hiện đại với thiết kế thanh lịch.",
+      "image": "https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=500",
+      "price": 3200000,
+      "category": "Lưu trữ",
+      "company": "ATELIER"
+    },
+    {
+      "id": "5",
+      "name": "Đèn Treo Trang Trí",
+      "description": "Đèn treo nghệ thuật mang lại ánh sáng ấm áp cho không gian sống hiện đại.",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=500",
+      "price": 1800000,
+      "category": "Ánh sáng",
+      "company": "ATELIER"
+    },
+    {
+      "id": "6",
+      "name": "Bàn Cà Phê Tối Giản",
+      "description": "Bàn cà phê nhỏ gọn phù hợp cho căn hộ hiện đại với thiết kế tối giản.",
+      "image": "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=500",
+      "price": 2500000,
+      "category": "Bàn",
+      "company": "ATELIER"
+    },
+    {
+      "id": "7",
+      "name": "Ghế Bành Vải",
+      "description": "Ghế bành bọc vải mềm mại với phong cách hiện đại và thiết kế tinh tế.",
+      "image": "https://images.unsplash.com/photo-1519947486511-46149fa0a254?w=500",
+      "price": 4500000,
+      "category": "Ghế ngồi",
+      "company": "ATELIER"
+    },
+    {
+      "id": "8",
+      "name": "Đèn Ngủ Đầu Giường",
+      "description": "Đèn ngủ sang trọng với lớp sơn mờ tinh tế phù hợp cho phòng ngủ hiện đại.",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500",
+      "price": 950000,
+      "category": "Đèn ngủ",
+      "company": "ATELIER"
+    },
+    {
+      "id": "9",
+      "name": "Đồng Hồ Treo Tường",
+      "description": "Đồng hồ treo tường phong cách Scandinavian hiện đại với thiết kế tối giản.",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500",
+      "price": 850000,
+      "category": "Trang trí",
+      "company": "ATELIER"
+    },
+    {
+      "id": "10",
+      "name": "Đèn Cây Cao Cấp",
+      "description": "Đèn cây kim loại với thiết kế sang trọng phù hợp không gian phòng khách.",
+      "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=500",
+      "price": 3500000,
+      "category": "Đèn trang trí",
+      "company": "ATELIER"
+    },
+    {
+      "id": "11",
+      "name": "Gối Linen Mềm",
+      "description": "Gối tựa bằng vải linen mềm mại tạo cảm giác thoải mái và sang trọng.",
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=500",
+      "price": 650000,
+      "category": "Trang trí",
+      "company": "ATELIER"
+    },
+    {
+      "id": "12",
+      "name": "Gương Tròn Nghệ Thuật",
+      "description": "Gương tròn khung kim loại đen đầy tinh tế giúp mở rộng không gian sống.",
+      "image": "https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=500",
+      "price": 2200000,
+      "category": "Trang trí",
+      "company": "ATELIER"
+    },
+    {
+      "id": "13",
+      "name": "Bàn Phụ Mặt Đá",
+      "description": "Bàn phụ mặt đá nhỏ gọn dành cho không gian sang trọng và hiện đại.",
+      "image": "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=500",
+      "price": 2800000,
+      "category": "Nội thất",
+      "company": "ATELIER"
+    },
+    {
+      "id": "14",
+      "name": "Tủ Gỗ Tự Nhiên",
+      "description": "Tủ gỗ cao cấp với nhiều ngăn chứa tiện lợi dành cho không gian hiện đại.",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500",
+      "price": 7200000,
+      "category": "Lưu trữ",
+      "company": "ATELIER"
+    },
+    {
+      "id": "15",
+      "name": "Ghế Lounge Bắc Âu",
+      "description": "Ghế lounge phong cách Bắc Âu mang lại sự thoải mái và sang trọng.",
+      "image": "https://images.unsplash.com/photo-1519947486511-46149fa0a254?w=500",
+      "price": 6800000,
+      "category": "Ghế thư giãn",
+      "company": "ATELIER"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
